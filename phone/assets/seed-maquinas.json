@@ -1,0 +1,1767 @@
+{
+ "groups": [
+  "Peito",
+  "Costas",
+  "Pernas",
+  "Ombros",
+  "Braços",
+  "Core",
+  "Glúteos",
+  "Panturrilha",
+  "Cardio"
+ ],
+ "machines": [
+  {
+   "number": 1,
+   "exercise": "Abdominal Supra no Aparelho",
+   "group": "Core",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 2,
+   "exercise": "Barra Paralela",
+   "group": "Braços",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 3,
+   "exercise": "Banco Romano",
+   "group": "Core",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 4,
+   "exercise": "Cross Over",
+   "group": "Costas",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 5,
+   "exercise": "Barra Guiada (Smith)",
+   "group": "Pernas",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 6,
+   "exercise": "Graviton",
+   "group": "Costas",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 7,
+   "exercise": "Agachamento com Barra (Gaiola / Suporte)",
+   "group": "Pernas",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 8,
+   "exercise": "Banco Abdutor",
+   "group": "Glúteos",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 9,
+   "exercise": "Banco Adutor",
+   "group": "Pernas",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 11,
+   "exercise": "Banco Flexor",
+   "group": "Pernas",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 12,
+   "exercise": "Banco (Ponte / Afundo)",
+   "group": "Core",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 13,
+   "exercise": "Banco Declinado",
+   "group": "Peito",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 14,
+   "exercise": "Peitoral Voador (Peck Deck / Voador Inverso)",
+   "group": "Peito",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 15,
+   "exercise": "Desenvolvimento Articulado",
+   "group": "Ombros",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 16,
+   "exercise": "Desenvolvimento com Barra",
+   "group": "Ombros",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 17,
+   "exercise": "Desenvolvimento no Aparelho",
+   "group": "Ombros",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 18,
+   "exercise": "Hack",
+   "group": "Pernas",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 19,
+   "exercise": "Leg Press 45",
+   "group": "Pernas",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 20,
+   "exercise": "Leg Press 90",
+   "group": "Pernas",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 21,
+   "exercise": "Leg Press Horizontal",
+   "group": "Pernas",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 22,
+   "exercise": "Mesa Flexora",
+   "group": "Pernas",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 23,
+   "exercise": "Panturrilha Aparelho Vertical",
+   "group": "Panturrilha",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 24,
+   "exercise": "Panturrilha Máquina Sentado (Banco Solear)",
+   "group": "Panturrilha",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 25,
+   "exercise": "Pulldown Máquina",
+   "group": "Costas",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 26,
+   "exercise": "Pulley",
+   "group": "Costas",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 27,
+   "exercise": "Remada Articulada",
+   "group": "Costas",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 28,
+   "exercise": "Remada Baixa",
+   "group": "Costas",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 30,
+   "exercise": "Rosca Scott Aparelho",
+   "group": "Braços",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 31,
+   "exercise": "Banco Scott (Barra / Halteres)",
+   "group": "Braços",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 32,
+   "exercise": "Supino Aparelho 45",
+   "group": "Peito",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 33,
+   "exercise": "Supino Banco 45 (Inclinado)",
+   "group": "Peito",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 34,
+   "exercise": "Supino Reto (Banco)",
+   "group": "Peito",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 35,
+   "exercise": "Supino Reto Vertical",
+   "group": "Peito",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 36,
+   "exercise": "Elevação de Quadril na Máquina",
+   "group": "Glúteos",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 37,
+   "exercise": "Glúteo 3 Apoios Máquina",
+   "group": "Glúteos",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 38,
+   "exercise": "Agachamento Máquina com Apoio",
+   "group": "Pernas",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 40,
+   "exercise": "Pulley Máquina Articulado",
+   "group": "Costas",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 43,
+   "exercise": "Abdominal Canivete no Aparelho",
+   "group": "Core",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 44,
+   "exercise": "Apolete (Polia Baixa / Caneleira)",
+   "group": "Glúteos",
+   "notes": "",
+   "photo": ""
+  },
+  {
+   "number": 45,
+   "exercise": "Abdução de Ombros Máquina",
+   "group": "Ombros",
+   "notes": "",
+   "photo": ""
+  }
+ ],
+ "exercises": [
+  {
+   "machine": 1,
+   "name": "ABDOMINAL SUPRA NO APARELHO",
+   "group": "Core"
+  },
+  {
+   "machine": 2,
+   "name": "TRICEPS NA BARRA PARALELA",
+   "group": "Braços"
+  },
+  {
+   "machine": 3,
+   "name": "ABDOMINAL OBLIQUO NO BANCO ROMA...",
+   "group": "Core"
+  },
+  {
+   "machine": 3,
+   "name": "EXTENSAO DE TRONCO NO BANCO ROM...",
+   "group": "Costas"
+  },
+  {
+   "machine": 4,
+   "name": "ABDUCAO DE QUADRIL NO CROSS OVER",
+   "group": "Glúteos"
+  },
+  {
+   "machine": 4,
+   "name": "CRUCIFIXO CROSS OVER POLIA ALTA",
+   "group": "Peito"
+  },
+  {
+   "machine": 4,
+   "name": "CRUCIFIXO CROSS OVER POLIA MEDIA",
+   "group": "Peito"
+  },
+  {
+   "machine": 4,
+   "name": "CRUCIFIXO INVERSO NO CROSS OVER",
+   "group": "Ombros"
+  },
+  {
+   "machine": 4,
+   "name": "CRUCIFIXO INVERSO NO CROSS OVER C...",
+   "group": "Ombros"
+  },
+  {
+   "machine": 4,
+   "name": "CRUCIFIXO NO CROSS POLIA BAIXA",
+   "group": "Peito"
+  },
+  {
+   "machine": 4,
+   "name": "ELEVACAO FRONTAL CROSS OVER NEUT...",
+   "group": "Ombros"
+  },
+  {
+   "machine": 4,
+   "name": "ELEVACAO FRONTAL CROSS OVER PRON...",
+   "group": "Ombros"
+  },
+  {
+   "machine": 4,
+   "name": "ELEVACAO FRONTAL CROSS OVER SUPI...",
+   "group": "Ombros"
+  },
+  {
+   "machine": 4,
+   "name": "ELEVACAO LATERAL NO CROSS OVER",
+   "group": "Ombros"
+  },
+  {
+   "machine": 4,
+   "name": "GLUTEO NO CROSS OVER JOELHO ESTE...",
+   "group": "Glúteos"
+  },
+  {
+   "machine": 4,
+   "name": "GLUTEO NO CROSS OVER JOELHO FLETI...",
+   "group": "Glúteos"
+  },
+  {
+   "machine": 4,
+   "name": "REMADA ALTA NO CROSS OVER",
+   "group": "Ombros"
+  },
+  {
+   "machine": 4,
+   "name": "REMADA CURVADA NO CROSS NEUTRA ...",
+   "group": "Costas"
+  },
+  {
+   "machine": 4,
+   "name": "REMADA CURVADA NO CROSS OVER NE... (variação 1)",
+   "group": "Costas"
+  },
+  {
+   "machine": 4,
+   "name": "REMADA CURVADA NO CROSS OVER NE... (variação 2)",
+   "group": "Costas"
+  },
+  {
+   "machine": 4,
+   "name": "REMADA CURVADA NO CROSS OVER PR... (variação 1)",
+   "group": "Costas"
+  },
+  {
+   "machine": 4,
+   "name": "REMADA CURVADA NO CROSS OVER PR... (variação 2)",
+   "group": "Costas"
+  },
+  {
+   "machine": 4,
+   "name": "REMADA CURVADA NO CROSS OVER SU...",
+   "group": "Costas"
+  },
+  {
+   "machine": 4,
+   "name": "REMADA UNILATERAL NO CROSS OVER ... (variação 1)",
+   "group": "Costas"
+  },
+  {
+   "machine": 4,
+   "name": "REMADA UNILATERAL NO CROSS OVER ... (variação 2)",
+   "group": "Costas"
+  },
+  {
+   "machine": 4,
+   "name": "REMADA UNILATERAL NO CROSS OVER ... (variação 3)",
+   "group": "Costas"
+  },
+  {
+   "machine": 4,
+   "name": "ROSCA CORDA NO CROSS OVER BILATE...",
+   "group": "Braços"
+  },
+  {
+   "machine": 4,
+   "name": "ROSCA CORDA NO CROSS OVER UNILAT...",
+   "group": "Braços"
+  },
+  {
+   "machine": 4,
+   "name": "ROSCA DIRETA CROSS OVER BILATERAL",
+   "group": "Braços"
+  },
+  {
+   "machine": 4,
+   "name": "ROSCA DIRETA CROSS OVER UNILATERAL",
+   "group": "Braços"
+  },
+  {
+   "machine": 4,
+   "name": "ROSCA INVERSA NO CROSS OVER",
+   "group": "Braços"
+  },
+  {
+   "machine": 4,
+   "name": "ROSCA NO CROSS ACIMA DE 90 BILA",
+   "group": "Braços"
+  },
+  {
+   "machine": 4,
+   "name": "ROSCA NO CROSS ACIMA DE 90 BILATE...",
+   "group": "Braços"
+  },
+  {
+   "machine": 4,
+   "name": "ROSCA NO CROSS ACIMA DE 90 UNILAT...",
+   "group": "Braços"
+  },
+  {
+   "machine": 4,
+   "name": "ROTACAO EXTERNA DE OMBRO NO CRO...",
+   "group": "Ombros"
+  },
+  {
+   "machine": 4,
+   "name": "ROTACAO INTERNA DE OMBRO NO CRO...",
+   "group": "Ombros"
+  },
+  {
+   "machine": 4,
+   "name": "SUPINO NO CROSS OVER",
+   "group": "Peito"
+  },
+  {
+   "machine": 4,
+   "name": "TRICEPS CORDA NO CROSS OVER",
+   "group": "Braços"
+  },
+  {
+   "machine": 4,
+   "name": "TRICEPS CROSS OVER UNILATERAL PRO...",
+   "group": "Braços"
+  },
+  {
+   "machine": 4,
+   "name": "TRICEPS FRANCES CROSS CORDA",
+   "group": "Braços"
+  },
+  {
+   "machine": 4,
+   "name": "TRICEPS FRANCES NO CROSS UNI",
+   "group": "Braços"
+  },
+  {
+   "machine": 4,
+   "name": "TRICEPS KICKBACK CROSS BILATERAL",
+   "group": "Braços"
+  },
+  {
+   "machine": 4,
+   "name": "TRICEPS KICKBACK CROSS UNILATERAL",
+   "group": "Braços"
+  },
+  {
+   "machine": 4,
+   "name": "TRICEPS NO CROSS UNI SUP",
+   "group": "Braços"
+  },
+  {
+   "machine": 4,
+   "name": "TRICEPS PULLEY CROSS PRO - INI",
+   "group": "Braços"
+  },
+  {
+   "machine": 4,
+   "name": "TRICEPS PULLEY CROSS SUP",
+   "group": "Braços"
+  },
+  {
+   "machine": 4,
+   "name": "TRICEPS PULLEY NO CROSS OVER PRON...",
+   "group": "Braços"
+  },
+  {
+   "machine": 4,
+   "name": "TRICEPS TESTA NO CROSS OVER",
+   "group": "Braços"
+  },
+  {
+   "machine": 4,
+   "name": "TRICEPS TESTA NO CROSS UNI",
+   "group": "Braços"
+  },
+  {
+   "machine": 5,
+   "name": "AFUNDO NA BARRA GUIADA",
+   "group": "Pernas"
+  },
+  {
+   "machine": 5,
+   "name": "AGACHAMENTO NA BARRA GUIADA",
+   "group": "Pernas"
+  },
+  {
+   "machine": 6,
+   "name": "AFUNDO NO GRAVITON",
+   "group": "Pernas"
+  },
+  {
+   "machine": 6,
+   "name": "GRAVITON PUXADA FRENTE PRONADA - ...",
+   "group": "Costas"
+  },
+  {
+   "machine": 6,
+   "name": "GRAVITON PUXADA NEUTRA - INI",
+   "group": "Costas"
+  },
+  {
+   "machine": 6,
+   "name": "GRAVITON PUXADA SUPINADA - INI",
+   "group": "Costas"
+  },
+  {
+   "machine": 6,
+   "name": "TRICEPS PARALELA NO GRAVITON",
+   "group": "Braços"
+  },
+  {
+   "machine": 7,
+   "name": "AGACHAMENTO COM BARRA",
+   "group": "Pernas"
+  },
+  {
+   "machine": 8,
+   "name": "BANCO ABDUTOR - INI",
+   "group": "Glúteos"
+  },
+  {
+   "machine": 9,
+   "name": "BANCO ADUTOR - INI",
+   "group": "Pernas"
+  },
+  {
+   "machine": 11,
+   "name": "BANCO FLEXOR BILATERAL - INI",
+   "group": "Pernas"
+  },
+  {
+   "machine": 11,
+   "name": "BANCO FLEXOR UNILATERAL",
+   "group": "Pernas"
+  },
+  {
+   "machine": 12,
+   "name": "ABDOMINAL PONTE NO BANCO",
+   "group": "Core"
+  },
+  {
+   "machine": 12,
+   "name": "AFUNDO EM CIMA DO BANCO",
+   "group": "Pernas"
+  },
+  {
+   "machine": 13,
+   "name": "CRUCIFIXO NO BANCO DECLINADO",
+   "group": "Peito"
+  },
+  {
+   "machine": 13,
+   "name": "SUPINO BANCO DECLINADO COM BARRA",
+   "group": "Peito"
+  },
+  {
+   "machine": 13,
+   "name": "SUPINO BANCO DECLINADO COM HALTE...",
+   "group": "Peito"
+  },
+  {
+   "machine": 14,
+   "name": "CRUCIFIXO NO PEITORAL VOADOR - INI",
+   "group": "Peito"
+  },
+  {
+   "machine": 14,
+   "name": "PEITORAL VOADOR",
+   "group": "Peito"
+  },
+  {
+   "machine": 14,
+   "name": "VOADOR INVERSO - INI",
+   "group": "Ombros"
+  },
+  {
+   "machine": 15,
+   "name": "DESENVOLVIMENTO ARTICULADO - INI",
+   "group": "Ombros"
+  },
+  {
+   "machine": 16,
+   "name": "DESENVOLVIMENTO COM BARRA FRENT...",
+   "group": "Ombros"
+  },
+  {
+   "machine": 17,
+   "name": "DESENVOLVIMENTO NO APARELHO - INI",
+   "group": "Ombros"
+  },
+  {
+   "machine": 18,
+   "name": "HACK BILATERAL",
+   "group": "Pernas"
+  },
+  {
+   "machine": 18,
+   "name": "HACK UNILATERAL",
+   "group": "Pernas"
+  },
+  {
+   "machine": 19,
+   "name": "LEG PRESS 45",
+   "group": "Pernas"
+  },
+  {
+   "machine": 20,
+   "name": "LEG PRESS 90",
+   "group": "Pernas"
+  },
+  {
+   "machine": 21,
+   "name": "LEG PRESS HORIZONTAL",
+   "group": "Pernas"
+  },
+  {
+   "machine": 22,
+   "name": "MESA FLEXORA BILATERAL",
+   "group": "Pernas"
+  },
+  {
+   "machine": 22,
+   "name": "MESA FLEXORA UNILATERAL",
+   "group": "Pernas"
+  },
+  {
+   "machine": 23,
+   "name": "PANTURRILHA APARELHO VERTICAL",
+   "group": "Panturrilha"
+  },
+  {
+   "machine": 24,
+   "name": "PANTURRILHA MAQUINA SENTADO (BAN...",
+   "group": "Panturrilha"
+  },
+  {
+   "machine": 25,
+   "name": "PULLDOWN MAQUINA PRONADO",
+   "group": "Costas"
+  },
+  {
+   "machine": 25,
+   "name": "PULLDOWN MAQUINA SUPINADO",
+   "group": "Costas"
+  },
+  {
+   "machine": 26,
+   "name": "PULLEY COSTA PRONADA ABERTA",
+   "group": "Costas"
+  },
+  {
+   "machine": 26,
+   "name": "PULLEY FRENTE NEUTRA ABERTA",
+   "group": "Costas"
+  },
+  {
+   "machine": 26,
+   "name": "PULLEY FRENTE NEUTRA FECHADA - INI",
+   "group": "Costas"
+  },
+  {
+   "machine": 26,
+   "name": "PULLEY FRENTE PRONADA ABERTA",
+   "group": "Costas"
+  },
+  {
+   "machine": 26,
+   "name": "PULLEY FRENTE PRONADA FECHADA - INI",
+   "group": "Costas"
+  },
+  {
+   "machine": 26,
+   "name": "PULLEY FRENTE SUPINADA - INI",
+   "group": "Costas"
+  },
+  {
+   "machine": 27,
+   "name": "REMADA ARTICULADA NEUTRA",
+   "group": "Costas"
+  },
+  {
+   "machine": 27,
+   "name": "REMADA ARTICULADA NEUTRA UNI",
+   "group": "Costas"
+  },
+  {
+   "machine": 27,
+   "name": "REMADA ARTICULADA PRONADA ABERTA",
+   "group": "Costas"
+  },
+  {
+   "machine": 27,
+   "name": "REMADA ARTICULADA PRONADA UNILAT...",
+   "group": "Costas"
+  },
+  {
+   "machine": 27,
+   "name": "REMADA ARTICULADA SUPINADA",
+   "group": "Costas"
+  },
+  {
+   "machine": 28,
+   "name": "REMADA BAIXA NEUTRA ABERTA",
+   "group": "Costas"
+  },
+  {
+   "machine": 28,
+   "name": "REMADA BAIXA NEUTRA FECHADA - INI",
+   "group": "Costas"
+  },
+  {
+   "machine": 28,
+   "name": "REMADA BAIXA PRONADA ABERTA",
+   "group": "Costas"
+  },
+  {
+   "machine": 28,
+   "name": "REMADA BAIXA PRONADA FECHADA",
+   "group": "Costas"
+  },
+  {
+   "machine": 28,
+   "name": "REMADA BAIXA SUPINADA - INI",
+   "group": "Costas"
+  },
+  {
+   "machine": 28,
+   "name": "REMADA BAIXA UNI NEUTRA",
+   "group": "Costas"
+  },
+  {
+   "machine": 28,
+   "name": "REMADA BAIXA UNI PRO",
+   "group": "Costas"
+  },
+  {
+   "machine": 28,
+   "name": "REMADA BAIXA UNILATERAL NEUTRA",
+   "group": "Costas"
+  },
+  {
+   "machine": 28,
+   "name": "REMADA BAIXA UNILATERAL PRONADA",
+   "group": "Costas"
+  },
+  {
+   "machine": 28,
+   "name": "REMADA BAIXA UNILATERAL SUPINADA",
+   "group": "Costas"
+  },
+  {
+   "machine": 30,
+   "name": "ROSCA SCOTT APARELHO",
+   "group": "Braços"
+  },
+  {
+   "machine": 31,
+   "name": "ROSCA SCOTT COM BARRA",
+   "group": "Braços"
+  },
+  {
+   "machine": 31,
+   "name": "ROSCA SCOTT COM HALTER UNILATERAL",
+   "group": "Braços"
+  },
+  {
+   "machine": 31,
+   "name": "ROSCA SCOTT COM HALTERES BILATERAL",
+   "group": "Braços"
+  },
+  {
+   "machine": 32,
+   "name": "SUPINO APARELHO 45",
+   "group": "Peito"
+  },
+  {
+   "machine": 33,
+   "name": "SUPINO BANCO 45 COM BARRA",
+   "group": "Peito"
+  },
+  {
+   "machine": 33,
+   "name": "SUPINO BANCO 45 COM HALTERES",
+   "group": "Peito"
+  },
+  {
+   "machine": 34,
+   "name": "SUPINO RETO COM HALTERES",
+   "group": "Peito"
+  },
+  {
+   "machine": 34,
+   "name": "SUPINO RETO NA BARRA",
+   "group": "Peito"
+  },
+  {
+   "machine": 35,
+   "name": "SUPINO RETO VERTICAL - INI",
+   "group": "Peito"
+  },
+  {
+   "machine": 36,
+   "name": "ELEVACAO DE QUADRIL NA MAQUINA",
+   "group": "Glúteos"
+  },
+  {
+   "machine": 37,
+   "name": "GLUTEO 3 APOIOS MAQUINA",
+   "group": "Glúteos"
+  },
+  {
+   "machine": 38,
+   "name": "AGACHAMENTO MAQUINA COM APOIO ...",
+   "group": "Pernas"
+  },
+  {
+   "machine": 38,
+   "name": "AGACHAMENTO MAQUINA COM APOIO F...",
+   "group": "Pernas"
+  },
+  {
+   "machine": 40,
+   "name": "PULLEY ARTICULADO - INI",
+   "group": "Costas"
+  },
+  {
+   "machine": 40,
+   "name": "PULLEY MAQUINA ARTICULADO - INI",
+   "group": "Costas"
+  },
+  {
+   "machine": 43,
+   "name": "ABDOMINAL CANIVETE NO APARELHO",
+   "group": "Core"
+  },
+  {
+   "machine": 44,
+   "name": "ABDUCAO DE QUADRIL NO APOLETE",
+   "group": "Glúteos"
+  },
+  {
+   "machine": 44,
+   "name": "ADUCAO DE QUADRIL NO APOLETE",
+   "group": "Pernas"
+  },
+  {
+   "machine": 44,
+   "name": "GLUTEO NO APOLETE",
+   "group": "Glúteos"
+  },
+  {
+   "machine": 45,
+   "name": "ABDUCAO DE OMBROS MAQUINA",
+   "group": "Ombros"
+  },
+  {
+   "machine": 0,
+   "name": "ABDOMINAL CANIVETE NO SOLO",
+   "group": "Core"
+  },
+  {
+   "machine": 0,
+   "name": "ABDOMINAL COM ROLO",
+   "group": "Core"
+  },
+  {
+   "machine": 0,
+   "name": "ABDOMINAL INFRA NA BARRA PARALELA",
+   "group": "Core"
+  },
+  {
+   "machine": 0,
+   "name": "ABDOMINAL INFRA NO SOLO - INI",
+   "group": "Core"
+  },
+  {
+   "machine": 0,
+   "name": "ABDOMINAL INFRA PERNAS ALTERNADAS",
+   "group": "Core"
+  },
+  {
+   "machine": 0,
+   "name": "ABDOMINAL OBLIQUO ALTERNADO",
+   "group": "Core"
+  },
+  {
+   "machine": 0,
+   "name": "ABDOMINAL OBLIQUO AMPLITUDE MAXIMA",
+   "group": "Core"
+  },
+  {
+   "machine": 0,
+   "name": "ABDOMINAL OBLIQUO DE LADO - INI",
+   "group": "Core"
+  },
+  {
+   "machine": 0,
+   "name": "ABDOMINAL OBLIQUO NA BARRA PARALELA",
+   "group": "Core"
+  },
+  {
+   "machine": 0,
+   "name": "ABDOMINAL OBLIQUO NA BOLA ALTERNADO",
+   "group": "Core"
+  },
+  {
+   "machine": 0,
+   "name": "ABDOMINAL OBLIQUO PEDALANDO",
+   "group": "Core"
+  },
+  {
+   "machine": 0,
+   "name": "ABDOMINAL OBLIQUO SENTADO NA MAQUINA",
+   "group": "Core"
+  },
+  {
+   "machine": 0,
+   "name": "ABDOMINAL OBLIQUO UNILATERAL - INI",
+   "group": "Core"
+  },
+  {
+   "machine": 0,
+   "name": "ABDOMINAL OBLIQUO UNILATERAL NA BOLA",
+   "group": "Core"
+  },
+  {
+   "machine": 0,
+   "name": "ABDOMINAL PONTE (VACUO) NA BOLA",
+   "group": "Core"
+  },
+  {
+   "machine": 0,
+   "name": "ABDOMINAL PONTE (VACUO) NO SOLO - INI",
+   "group": "Core"
+  },
+  {
+   "machine": 0,
+   "name": "ABDOMINAL PONTE LATERAL",
+   "group": "Core"
+  },
+  {
+   "machine": 0,
+   "name": "ABDOMINAL PRANCHA COM ESCALADOR",
+   "group": "Core"
+  },
+  {
+   "machine": 0,
+   "name": "ABDOMINAL PRANCHA PES FIXOS",
+   "group": "Core"
+  },
+  {
+   "machine": 0,
+   "name": "ABDOMINAL SUPRA NA BOLA",
+   "group": "Core"
+  },
+  {
+   "machine": 0,
+   "name": "ABDOMINAL SUPRA NO SOLO - INI",
+   "group": "Core"
+  },
+  {
+   "machine": 0,
+   "name": "ABDUCAO DE QUADRIL DEITADO COM CANE...",
+   "group": "Glúteos"
+  },
+  {
+   "machine": 0,
+   "name": "ABDUCAO DE QUADRIL EM PE COM CANELEI...",
+   "group": "Glúteos"
+  },
+  {
+   "machine": 0,
+   "name": "ABDUTOR MAQUINA ARTICULADO STRENGTH",
+   "group": "Glúteos"
+  },
+  {
+   "machine": 0,
+   "name": "ABDUTOR MAQUINA EM PE",
+   "group": "Glúteos"
+  },
+  {
+   "machine": 0,
+   "name": "ADUCAO DE QUADRIL BILATERAL COM CANE...",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "ADUCAO DE QUADRIL DEITADO COM CANEL...",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "AFUNDO COM BARRA ENTRE AS PERNAS",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "AFUNDO COM HALTERES",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "AGACHAMENTO BOLA ESTÁTICO",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "AGACHAMENTO CALICE",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "AGACHAMENTO COM CINTO SUMO STRENG...",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "AGACHAMENTO COM HALTERS",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "AGACHAMENTO ESTACAO STRENGTH",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "AGACHAMENTO LATERAL",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "AGACHAMENTO MAQUINA",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "AGACHAMENTO MAQUINA ESTACAO STREN...",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "AGACHAMENTO NA BARRA LIVRE",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "AGACHAMENTO NA BOLA",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "AGACHAMENTO PENDULO",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "AGACHAMENTO SISSY",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "AGACHAMENTO SUMO",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "BANCO EXTENSOR BILATERAL - INI",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "BANCO EXTENSOR UNILATERAL",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "BANCO EXTENSOR UNILATERAL ARTICULAD...",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "BARRA FIXA FRENTE PRONADA",
+   "group": "Costas"
+  },
+  {
+   "machine": 0,
+   "name": "BARRA FIXA FRENTE SUPINADA",
+   "group": "Costas"
+  },
+  {
+   "machine": 0,
+   "name": "BULGARO",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "CARDIOHIT",
+   "group": "Cardio"
+  },
+  {
+   "machine": 0,
+   "name": "CRUCIFIXO ARTICULADO STRENGTH",
+   "group": "Peito"
+  },
+  {
+   "machine": 0,
+   "name": "CRUCIFIXO BANCO 30",
+   "group": "Peito"
+  },
+  {
+   "machine": 0,
+   "name": "CRUCIFIXO BANCO 45",
+   "group": "Peito"
+  },
+  {
+   "machine": 0,
+   "name": "CRUCIFIXO INVERSO NO BANCO INCLINADO ...",
+   "group": "Ombros"
+  },
+  {
+   "machine": 0,
+   "name": "CRUCIFIXO NO BANCO RETO",
+   "group": "Peito"
+  },
+  {
+   "machine": 0,
+   "name": "CRUCIXO INVERSO COM HALTERS",
+   "group": "Ombros"
+  },
+  {
+   "machine": 0,
+   "name": "DESENVOLVIMENTO ALTERNADO COM HALT...",
+   "group": "Ombros"
+  },
+  {
+   "machine": 0,
+   "name": "DESENVOLVIMENTO ARNOLD COM HALTERES",
+   "group": "Ombros"
+  },
+  {
+   "machine": 0,
+   "name": "DESENVOLVIMENTO COM HALTERES",
+   "group": "Ombros"
+  },
+  {
+   "machine": 0,
+   "name": "ELEVACAO DE QUADRIL MAQUINA STRENGTH",
+   "group": "Glúteos"
+  },
+  {
+   "machine": 0,
+   "name": "ELEVACAO DE QUADRIL NA BOLA",
+   "group": "Glúteos"
+  },
+  {
+   "machine": 0,
+   "name": "ELEVACAO DE QUADRIL NO AP",
+   "group": "Glúteos"
+  },
+  {
+   "machine": 0,
+   "name": "ELEVACAO DE QUADRIL NO SOLO - INI",
+   "group": "Glúteos"
+  },
+  {
+   "machine": 0,
+   "name": "ELEVACAO FRONTAL ALTERNADA PRONADA",
+   "group": "Ombros"
+  },
+  {
+   "machine": 0,
+   "name": "ELEVACAO FRONTAL C/ HALTERES PRO - INI",
+   "group": "Ombros"
+  },
+  {
+   "machine": 0,
+   "name": "ELEVACAO FRONTAL COM ANILHA",
+   "group": "Ombros"
+  },
+  {
+   "machine": 0,
+   "name": "ELEVACAO FRONTAL COM BARRA NEUTRA",
+   "group": "Ombros"
+  },
+  {
+   "machine": 0,
+   "name": "ELEVACAO FRONTAL COM BARRA PRONADA",
+   "group": "Ombros"
+  },
+  {
+   "machine": 0,
+   "name": "ELEVACAO FRONTAL COM BARRA SUPINADA",
+   "group": "Ombros"
+  },
+  {
+   "machine": 0,
+   "name": "ELEVACAO FRONTAL COM HALTERES NEUTR...",
+   "group": "Ombros"
+  },
+  {
+   "machine": 0,
+   "name": "ELEVACAO FRONTAL COM HALTERES PRONA...",
+   "group": "Ombros"
+  },
+  {
+   "machine": 0,
+   "name": "ELEVACAO FRONTAL COM HALTERES SUPIN...",
+   "group": "Ombros"
+  },
+  {
+   "machine": 0,
+   "name": "ELEVACAO LATERAL 180",
+   "group": "Ombros"
+  },
+  {
+   "machine": 0,
+   "name": "ELEVACAO LATERAL NEUTRA",
+   "group": "Ombros"
+  },
+  {
+   "machine": 0,
+   "name": "ELEVACAO LATERAL NO BANCO INCLINADO",
+   "group": "Ombros"
+  },
+  {
+   "machine": 0,
+   "name": "ELEVACAO LATERAL PRONADA - INI",
+   "group": "Ombros"
+  },
+  {
+   "machine": 0,
+   "name": "ELEVACAO LATERAL SUPINADA",
+   "group": "Ombros"
+  },
+  {
+   "machine": 0,
+   "name": "ELEVACAO PELVICA LIVRE STRENGTH",
+   "group": "Glúteos"
+  },
+  {
+   "machine": 0,
+   "name": "ENCOLHIMENTO DE OMBROS",
+   "group": "Ombros"
+  },
+  {
+   "machine": 0,
+   "name": "EXTENSAO DE JOELHOS SENTADO COM CAN...",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "EXTENSÃO DE OMBROS NO CROSS OVER",
+   "group": "Ombros"
+  },
+  {
+   "machine": 0,
+   "name": "EXTENSAO DE TRONCO NO SOLO - INI",
+   "group": "Costas"
+  },
+  {
+   "machine": 0,
+   "name": "EXTENSAO DO PUNHO COM BARRA",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "FLEXAO DE BRACOS - INI",
+   "group": "Peito"
+  },
+  {
+   "machine": 0,
+   "name": "FLEXÃO DE BRAÇOS BANCO",
+   "group": "Peito"
+  },
+  {
+   "machine": 0,
+   "name": "FLEXAO DE BRACOS FECHADA NO SOLO - INI",
+   "group": "Peito"
+  },
+  {
+   "machine": 0,
+   "name": "FLEXAO DE JOELHOS EM 3 APOIOS",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "FLEXAO DE JOELHOS EM PE COM CANELEIR...",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "FLEXAO DE JOELHOS UNILATERAL DEITADO ...",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "FLEXAO DE QUADRIL DEITADO COM JOELHO ...",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "FLEXAO DE QUADRIL EM PE COM COM JOEL...",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "FLEXAO DE QUADRIL EM PE JE - INI",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "FLEXAO DE QUADRIL EM PE JOELHO FLETIDO",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "FLEXAO DE QUADRIL UNILATERAL SENTADO ...",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "FLEXAO DO PUNHO COM BARRA",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "FLEXAO DO QUADRIL COM JOELHO FLETIDO",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "FLEXÃO NORDICA NO APARELHO",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "FLEXAO NORDICA STRENGTH",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "FLEXOR UNILATERAL EM PE STRENGTH",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "GLUTEO 3 APOIOS COM JOELHO ESTENDIDO...",
+   "group": "Glúteos"
+  },
+  {
+   "machine": 0,
+   "name": "GLUTEO 3 APOIOS COM JOELHO FLETIDO",
+   "group": "Glúteos"
+  },
+  {
+   "machine": 0,
+   "name": "GLUTEO 3 APOIOS NO AP",
+   "group": "Glúteos"
+  },
+  {
+   "machine": 0,
+   "name": "GLUTEO 3 APOIOS NO BANCO RETO COM JO...",
+   "group": "Glúteos"
+  },
+  {
+   "machine": 0,
+   "name": "GLUTEO EM PE COM CANELEIRA - INI",
+   "group": "Glúteos"
+  },
+  {
+   "machine": 0,
+   "name": "LEG HORIZONTAL ARTICULADO STRENGTH",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "LEG PRESS 45 LINEAR STRENGHT",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "LEG PRESS UNILATERAL ARTICULADO STRE...",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "PANTURRILHA LIVRE BILATERAL - INI",
+   "group": "Panturrilha"
+  },
+  {
+   "machine": 0,
+   "name": "PANTURRILHA LIVRE UNILATERAL - INI",
+   "group": "Panturrilha"
+  },
+  {
+   "machine": 0,
+   "name": "PRATIQUE CYCLE INDOOR",
+   "group": "Cardio"
+  },
+  {
+   "machine": 0,
+   "name": "PULLDOWN MAQUINA ARTICULADO",
+   "group": "Costas"
+  },
+  {
+   "machine": 0,
+   "name": "PULLEY ARTICULADO STRENGTH",
+   "group": "Costas"
+  },
+  {
+   "machine": 0,
+   "name": "PULLOVER COM 2 HALTERES",
+   "group": "Costas"
+  },
+  {
+   "machine": 0,
+   "name": "PULLOVER COM HALTERES",
+   "group": "Costas"
+  },
+  {
+   "machine": 0,
+   "name": "REMADA ALTA C/ HALTERES",
+   "group": "Ombros"
+  },
+  {
+   "machine": 0,
+   "name": "REMADA ARTICULADA STRENGTH",
+   "group": "Costas"
+  },
+  {
+   "machine": 0,
+   "name": "REMADA CURVADA C/ BARRA PRO ABERTA",
+   "group": "Costas"
+  },
+  {
+   "machine": 0,
+   "name": "REMADA CURVADA C/ HALTERES NEUTRA",
+   "group": "Costas"
+  },
+  {
+   "machine": 0,
+   "name": "REMADA CURVADA COM BARRA NEUTRA",
+   "group": "Costas"
+  },
+  {
+   "machine": 0,
+   "name": "REMADA CURVADA COM BARRA PRONADA A...",
+   "group": "Costas"
+  },
+  {
+   "machine": 0,
+   "name": "REMADA CURVADA COM BARRA SUPINADA",
+   "group": "Costas"
+  },
+  {
+   "machine": 0,
+   "name": "REMADA CURVADA COM HALTERES NEUTRA",
+   "group": "Costas"
+  },
+  {
+   "machine": 0,
+   "name": "REMADA CURVADA COM HALTERES PRONAD...",
+   "group": "Costas"
+  },
+  {
+   "machine": 0,
+   "name": "REMADA CURVADA COM HALTERES SUPINADA",
+   "group": "Costas"
+  },
+  {
+   "machine": 0,
+   "name": "REMADA NA POLIA PEGADA SUPINADA, NEU...",
+   "group": "Costas"
+  },
+  {
+   "machine": 0,
+   "name": "REMADA UNILATERAL COM HALTERS NEUTRA",
+   "group": "Costas"
+  },
+  {
+   "machine": 0,
+   "name": "REMADA UNILATERAL COM HALTERS PRONA...",
+   "group": "Costas"
+  },
+  {
+   "machine": 0,
+   "name": "REMADA UNILATERAL COM HALTERS SUPINA...",
+   "group": "Costas"
+  },
+  {
+   "machine": 0,
+   "name": "ROSCA 15 COM BARRA",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "ROSCA 21 COM BARRA",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "ROSCA 21 COM HALTERES",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "ROSCA ALTERNADA COM HALTERES - INI",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "ROSCA ALTERNADA ISO. 90",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "ROSCA ALTERNADA SUP",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "ROSCA ARNOLD",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "ROSCA BANCO 30 COM HALTERES",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "ROSCA CONCENTRADA",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "ROSCA DIRETA COM BARRA - INI",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "ROSCA DIRETA COM HALTERES - INI",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "ROSCA INVERSA COM BARRA",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "ROSCA INVERSA NO CROOS UNI",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "ROSCA MARTELO ALTERNADA",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "ROSCA MARTELO COM BARRA",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "ROSCA MARTELO COM HALTERES - INI",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "ROSCA PUNHO COM BARRA",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "ROTAÇÃO EXTERNA DE OMBRO COM HALTERS",
+   "group": "Ombros"
+  },
+  {
+   "machine": 0,
+   "name": "ROTACAO EXTERNA DE OMBRO NO BANCO 3...",
+   "group": "Ombros"
+  },
+  {
+   "machine": 0,
+   "name": "SISSY SQUAT MAQUINA",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "STIFF COM BARRA",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "STIFF COM HALTERES",
+   "group": "Pernas"
+  },
+  {
+   "machine": 0,
+   "name": "SUPINO ARTICULADO COM PEGADA PRONADA",
+   "group": "Peito"
+  },
+  {
+   "machine": 0,
+   "name": "SUPINO BANCO 30 COM BARRA",
+   "group": "Peito"
+  },
+  {
+   "machine": 0,
+   "name": "SUPINO BANCO 30 COM HALTERES",
+   "group": "Peito"
+  },
+  {
+   "machine": 0,
+   "name": "SUPINO DECLINADO ARTICULADO STRENGTH",
+   "group": "Peito"
+  },
+  {
+   "machine": 0,
+   "name": "SUPINO INCLINADO ARTICULADO STRENGHT",
+   "group": "Peito"
+  },
+  {
+   "machine": 0,
+   "name": "SUPINO RETO MAQUINA ARTICULADO",
+   "group": "Peito"
+  },
+  {
+   "machine": 0,
+   "name": "TRICEPS BANCO",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "TRICEPS CORDA UNILATERAL",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "TRICEPS FRANCES BILATERAL COM HALTER",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "TRICEPS FRANCES UNILATERAL COM HALTER",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "TRICEPS KICKBACK (COICE) COM HALTERES ...",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "TRICEPS KICKBACK (COICE) UNILATERAL",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "TRÍCEPS MÁQUINA",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "TRICEPS SUPINO FECHADO",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "TRICEPS TESTA BILATERAL COM HALTERES -...",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "TRICEPS TESTA COM BARRA NEUTRA",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "TRICEPS TESTA COM BARRA PRONADA",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "TRICEPS TESTA COM BARRA SUPINADA",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "TRICEPS TESTA NO CROSS OVER COM CORDA",
+   "group": "Braços"
+  },
+  {
+   "machine": 0,
+   "name": "TRICEPS TESTA UNILATERAL COM HALTER",
+   "group": "Braços"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shortcut_short">Registrar série</string>
+    <string name="shortcut_long">Registrar série no Treino</string>
+</resources>

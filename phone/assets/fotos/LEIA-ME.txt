@@ -1,0 +1,5 @@
+Fotos seed das máquinas: coloque aqui arquivos de imagem (ex.:
+maquina-1.jpg) e referencie o nome do arquivo no campo "photo" da
+máquina em ../seed-maquinas.json. No app, a foto é procurada primeiro
+no armazenamento interno do celular (foto escolhida no formulário da
+máquina) e depois nesta pasta de assets (fotos/<photo>).

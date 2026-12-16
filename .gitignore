@@ -1,0 +1,10 @@
+*.apk
+*.idsig
+build/
+build-phone/
+build-preview/
+hidden-backups/
+debug.keystore
+*.class
+.DS_Store
+local.properties
